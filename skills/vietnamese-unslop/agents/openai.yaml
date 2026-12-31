@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vietnamese Unslop"
+  short_description: "Viết, sửa và dịch tiếng Việt cho tự nhiên"
+  default_prompt: "Dùng $vietnamese-unslop để sửa bài này cho tự nhiên, giữ nguyên ý và giọng của tôi."
