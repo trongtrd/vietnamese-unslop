@@ -139,7 +139,23 @@ Xem thêm [hướng dẫn dùng skill của Claude](https://support.claude.com/e
 
 </details>
 
-### Cài qua marketplace trong Claude Code trên máy tính
+### Nhờ AI tự cài trong Codex, Antigravity hoặc Claude Code
+
+Mở agent bạn đang dùng rồi dán nguyên đoạn này:
+
+```text
+Cài skill này cho tôi để dùng được trong mọi dự án:
+https://github.com/trongtrd/vietnamese-unslop/tree/main/skills/vietnamese-unslop
+
+Chép cả thư mục, gồm cả thư mục con, vào thư mục skill cá nhân của bạn. Cài xong, báo cho tôi biết skill nằm ở đâu.
+```
+
+AI sẽ tự tải skill và chép vào đúng chỗ. Nếu AI xin phép tải tệp hoặc chạy lệnh, bạn xem qua rồi đồng ý. Cài xong, bạn mở cuộc trò chuyện mới để bắt đầu dùng. Nếu bạn dùng nhiều agent, hãy dán đoạn này vào từng agent.
+
+### Những cách cài khác
+
+<details>
+<summary><b>Cài qua marketplace trong Claude Code trên máy tính</b></summary>
 
 Mở Claude Code rồi chạy lần lượt hai lệnh:
 
@@ -148,16 +164,21 @@ Mở Claude Code rồi chạy lần lượt hai lệnh:
 /plugin install vietnamese-unslop@vietnamese-unslop
 ```
 
-### Cài cho Codex, Antigravity và Claude Code bằng một lệnh
+</details>
 
-Máy cần có Node.js. Lệnh dưới đây cài cho cả ba agent. Không dùng agent nào thì xóa tên agent ấy trước khi chạy. Nếu đã cài cho Claude Code qua marketplace thì xóa `claude-code` để khỏi cài hai lần:
+<details>
+<summary><b>Cài cho nhiều agent cùng lúc bằng một lệnh</b></summary>
+
+Máy cần có Node.js. Bạn xóa tên những agent không dùng trước khi chạy. Nếu đã cài cho Claude Code bằng cách khác thì xóa cả `claude-code` để khỏi cài hai lần:
 
 ```bash
 npx skills add trongtrd/vietnamese-unslop --global --copy --agent claude-code codex antigravity
 ```
 
+</details>
+
 <details>
-<summary><b>Không dùng Node.js? Chép thư mục skill bằng tay</b></summary>
+<summary><b>Tự chép thư mục skill vào máy</b></summary>
 
 Tải [vietnamese-unslop.zip](https://github.com/trongtrd/vietnamese-unslop/raw/main/dist/vietnamese-unslop.zip), giải nén, rồi chép thư mục `vietnamese-unslop` vào thư mục skill của agent:
 
