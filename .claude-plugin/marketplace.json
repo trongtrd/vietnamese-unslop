@@ -1,0 +1,17 @@
+{
+  "name": "vietnamese-unslop",
+  "description": "Skill giúp AI viết, sửa và dịch tiếng Việt cho tự nhiên, giữ ý và giọng của người viết.",
+  "owner": {
+    "name": "Trương Đức Trọng",
+    "url": "https://github.com/trongtrd"
+  },
+  "plugins": [
+    {
+      "name": "vietnamese-unslop",
+      "displayName": "Vietnamese Unslop",
+      "source": "./",
+      "description": "Giúp AI viết, sửa và dịch tiếng Việt cho tự nhiên, giữ ý và giọng của người viết.",
+      "category": "writing"
+    }
+  ]
+}

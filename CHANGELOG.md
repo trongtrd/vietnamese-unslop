@@ -1,5 +1,10 @@
 # Các phiên bản
 
+## 0.4.1
+
+- Cài được qua marketplace trên claude.ai và trong Claude Code.
+- Viết lại README cho rõ hơn. Bảng so sánh nay cho xem câu AI viết khi có và khi không có skill.
+
 ## 0.4.0
 
 Bản công khai đầu tiên. Skill viết mới, sửa và dịch văn bản tiếng Việt, gồm `SKILL.md` và bảy tệp tham khảo.

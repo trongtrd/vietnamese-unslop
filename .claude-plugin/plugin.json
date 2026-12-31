@@ -1,0 +1,14 @@
+{
+  "name": "vietnamese-unslop",
+  "displayName": "Vietnamese Unslop",
+  "version": "0.4.1",
+  "description": "Giúp AI viết, sửa và dịch tiếng Việt cho tự nhiên, giữ ý và giọng của người viết.",
+  "author": {
+    "name": "Trương Đức Trọng",
+    "url": "https://github.com/trongtrd"
+  },
+  "homepage": "https://github.com/trongtrd/vietnamese-unslop",
+  "repository": "https://github.com/trongtrd/vietnamese-unslop",
+  "license": "MIT",
+  "keywords": ["vietnamese", "tieng-viet", "writing", "editing", "translation"]
+}
