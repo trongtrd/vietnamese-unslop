@@ -6,7 +6,7 @@
 
 **Giúp AI viết tiếng Việt cho tự nhiên, tránh kiểu viết máy móc và sống sượng như robot.**
 
-[![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-0.4.1-blue)](CHANGELOG.md) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y_ph%C3%A9p-MIT-green)](LICENSE)
+[![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-0.4.2-blue)](CHANGELOG.md) [![Giấy phép CC BY-NC-SA 4.0](https://img.shields.io/badge/gi%E1%BA%A5y_ph%C3%A9p-CC_BY--NC--SA_4.0-green)](LICENSE)
 
 AI viết tiếng Việt đã khá trôi chảy, nhưng đọc lên vẫn hay lộ là máy viết: câu sáo, câu dịch từ tiếng Anh, dấu sao dán vào Zalo thành ký hiệu lạ. Có khi AI còn hứa thay bạn những điều bạn chưa hề nói.
 
@@ -200,4 +200,10 @@ Gặp câu nào nghe vẫn như máy, bạn mở [issue](https://github.com/tron
 
 Các thay đổi của từng phiên bản ghi ở [CHANGELOG](CHANGELOG.md).
 
-[MIT](LICENSE) © 2026 Trương Đức Trọng
+Skill này theo giấy phép [CC BY-NC-SA 4.0](LICENSE). Bạn được dùng, chép, sửa và chia sẻ lại, với ba điều kiện:
+
+- **Ghi tên tác giả** là Trương Đức Trọng, kèm đường dẫn về repo này, và nói rõ nếu bạn đã sửa.
+- **Không dùng vào mục đích thương mại.**
+- **Giữ nguyên giấy phép này** khi chia sẻ bản bạn đã sửa.
+
+© 2026 Trương Đức Trọng

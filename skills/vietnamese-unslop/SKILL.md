@@ -1,6 +1,7 @@
 ---
 name: vietnamese-unslop
 description: Viết mới, sửa và dịch văn bản tiếng Việt cho tự nhiên, mạch lạc, rõ ràng, giữ nguyên ý và giọng của người viết. Dùng khi soạn hoặc sửa email, tin nhắn, thông báo, báo cáo, công văn, bài đăng, bài báo, bài giải thích bằng tiếng Việt, khi dịch sang tiếng Việt hoặc bản dịch còn nghe như tiếng Anh, và khi bài bị chê là khó hiểu, sáo rỗng, máy móc.
+license: CC-BY-NC-SA-4.0, © 2026 Trương Đức Trọng, https://github.com/trongtrd/vietnamese-unslop
 ---
 
 # Viết tiếng Việt cho ra tiếng Việt
