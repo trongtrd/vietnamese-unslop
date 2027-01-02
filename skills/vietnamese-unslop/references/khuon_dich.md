@@ -8,6 +8,7 @@
 |---|---|---|---|
 | "được… bởi…" | Đơn được duyệt bởi trưởng phòng. | Đơn được trưởng phòng duyệt rồi. | "Bởi" chỉ lý do; câu kỹ thuật cố định |
 | "được làm từ", "được sử dụng để" | Túi này được làm từ vải bố và được sử dụng để đựng laptop. | Túi này bằng vải bố, dùng để đựng laptop. | Nói về chính quá trình làm ra |
+| "được đặt, được dán" nói vật ở đâu | Chìa khóa được để trong ngăn kéo. | Chìa khóa để trong ngăn kéo. | Nhấn vào việc đã có người làm; "được" là may mắn, được phép |
 | ", nơi…" | Một làng ven biển, nơi người dân làm muối. | Một làng ven biển. Người dân ở đây làm muối. | "Nơi" là danh từ: "nơi tôi sinh ra" |
 | "không… cho đến" | Cầu sẽ không thông xe cho đến tháng 3. | Đến tháng 3 cầu mới thông xe. | Dặn giữ nguyên: "Đừng bật máy cho đến khi thợ tới" |
 | ", một… của…" | Bà Tư, một người hàng xóm của tôi, | Bà Tư hàng xóm | Chức danh dài trong tin tức |
@@ -54,6 +55,7 @@ Lấy từ các bài AI dịch thật. Cột "Nên viết" giữ đủ nghĩa c�
 | "press and hold" | | nhấn và giữ | nhấn giữ | |
 | "we couldn't… your…" | We couldn't save your changes. | Chúng tôi không thể lưu các thay đổi của bạn. | Chưa lưu được thay đổi. | Thư trả lời riêng một khách |
 | "we'll be happy to help" | | chúng tôi rất sẵn lòng giúp đỡ | để được hỗ trợ | |
+| "If you have any questions…" | | Nếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ… | Anh chị cần hỏi gì cứ nhắn em. | Công văn: "Mọi thắc mắc xin liên hệ…" |
 | "If the problem persists" | | Nếu sự cố vẫn tiếp diễn | Nếu vẫn lỗi | Tài liệu kỹ thuật trang trọng |
 | "pleasantly surprised" | | bất ngờ một cách dễ chịu | mừng vì bất ngờ; có khi lại thấy vui | |
 | ", a move officials say…" | …by 2030, a move officials say is necessary | …vào năm 2030, một động thái mà giới chức cho là cần thiết | Tách câu: "Giới chức cho rằng phải làm vậy để…" | |

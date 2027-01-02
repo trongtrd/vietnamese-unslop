@@ -18,6 +18,10 @@
 | Đơn vị đo | Cách số một khoảng trắng. Phần trăm, độ C thường viết liền | 25 kg; 50%; 25°C | |
 | Tiêu đề | Viết hoa chữ đầu và tên riêng | Hướng dẫn nghỉ phép | |
 | Tên riêng nước ngoài | Giữ chữ gốc. Tên đã quen thì viết theo thói quen | New York; Pháp, Bắc Kinh | |
+| Dấu phẩy sau cụm mở đầu | Cụm ngắn chỉ thời gian, nơi chốn thì có hay không đều được | Sáng mai cả phòng họp. | |
+| Dấu phẩy giữa chủ ngữ và vị ngữ | Không đặt, trừ khi chủ ngữ rất dài hoặc câu lược chữ "là" | Khảo sát cho thấy đa số muốn đổi ca. | |
+| Dấu hai chấm | Báo trước phần giải thích hoặc liệt kê | Còn một việc: chốt danh sách. | |
+| Lời chú thích | Gắn với một từ đứng trước thì dùng gạch ngang hoặc dấu phẩy, lời chen thêm thì dùng ngoặc đơn | | |
 | Gạch ngang giữa câu | Có khoảng trắng hai bên, dùng ít | tuyến Hà Nội – Vinh | |
 | Dấu chấm cạnh ngoặc kép | Ngoặc ôm một cụm từ thì dấu chấm ở ngoài | gọi là "ngon". | |
 | Liệt kê | Không cần dấu phẩy trước "và" | phở, bún và miến | |

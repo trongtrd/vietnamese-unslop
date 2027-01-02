@@ -40,6 +40,7 @@ Lời chào, cảm ơn, xin lỗi, mong thông cảm, lời chúc là phép lị
 | Lời kết chất chuỗi | "Rất mong Quý khách thông cảm, tiếp tục ủng hộ và đồng hành." | Một câu "Rất mong anh chị thông cảm" là lễ, nên có |
 | Lời chúc khuôn | "Chúc hội thảo thành công tốt đẹp." | Một lời chúc ngắn là phép lịch sự, giữ được |
 | Lời hành chính trong thông báo nội bộ | "V/v", "toàn thể cán bộ, nhân viên", "Để phù hợp với tình hình…" | Cơ quan có mẫu |
+| Từ láy làm đẹp | "không khí rộn ràng, ấm áp", "ánh đèn lung linh" | Tả đúng một điều đã biết, một chỗ trong bài |
 | Ẩn dụ sẵn | "hành trang em mang theo", "sức mạnh của lãi kép" | Quảng cáo, diễn văn, một lần. Bỏ thì thay bằng cụm quen khác, đừng tự chế |
 
 ## Khuôn bài luận

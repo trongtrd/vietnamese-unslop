@@ -49,6 +49,8 @@ Báo cáo, bài lập luận, bài dài: đọc thêm `references/bai_dai.md`.
 - **Ý muốn người đọc nhớ thì để cuối câu.** "Hơi dài nhưng ý tốt" là khen, "ý tốt nhưng hơi dài" là chê.
 - **Trả động từ thật về làm vị ngữ.** "Tiến hành kiểm tra" viết "kiểm tra". "Có sự thay đổi" viết "thay đổi". "Được duyệt bởi trưởng phòng" viết "được trưởng phòng duyệt".
 - **Cặp từ nối không cần đủ đôi:** "Máy in hỏng nên em chưa in được." Cặp "không chỉ… mà còn…" chỉ dùng khi vế sau cao hơn hẳn.
+- **Người nhận ngắn đứng trước, vật dài đứng sau:** "gửi nhân viên mới bộ tài liệu hướng dẫn đăng ký khám sức khỏe", để người đọc khỏi chờ tới cuối câu mới biết gửi cho ai.
+- **Dùng cấu trúc câu tiếng Việt có sẵn:** động từ nối thẳng, điều kiện không cần "nếu", vật ở đâu không cần "được". Xem mục "Dùng cái tiếng Việt có sẵn" ở `SKILL.md`.
 
 ## Lớp 5. Chữ
 
@@ -59,6 +61,8 @@ Báo cáo, bài lập luận, bài dài: đọc thêm `references/bai_dai.md`.
 - **Giữ những tiếng nhỏ mang nghĩa:** "mua phải", "nóng lên", "cũng vậy", "được cái", "hóa ra". Sửa bài người khác, đừng xóa chúng như từ thừa.
 - **Có từ tiếng Việt quen dùng thì dùng.** Người viết và người đọc vẫn nói "deadline" với nhau thì để yên. Thuật ngữ kỹ thuật người trong nghề quen gọi bằng tiếng Anh, như "firmware", "API", thì giữ, không đặt tên mới.
 - **Chữ quen hơn chữ lạ.** Bỏ một cụm sáo thì thay bằng cụm khác người Việt vẫn nói, đừng tự chế. Chưa nghe ai nói câu ấy bao giờ thì quay lại cụm quen. Quảng cáo, lời chúc, thông báo chịu được cụm có sẵn, dùng một lần.
+- **Từ chỉ nguyên nhân mang thái độ:** "nhờ" dẫn tới điều tốt, "tại" có ý trách, "do" nhấn vào gốc sự việc, "vì" dùng được hầu hết mọi chỗ. "Nhờ chị chỉ giúp, em làm xong sớm."
+- **Không chồng hai lần mức độ:** "đông nghịt", không "rất đông nghịt".
 - **Bỏ ẩn dụ gượng, từ đệm mức độ, lời bình con số:** "chi phí đè nặng", "cực kỳ tối ưu", "lên tới 8 triệu".
 
 ## Lớp 6. Quy ước

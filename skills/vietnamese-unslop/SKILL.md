@@ -29,6 +29,16 @@ Bài chỉ chép lại dữ kiện thì đúng mà nhạt. Người đọc quý 
 - **Chơi với chính dữ kiện.** Một so sánh, một câu hỏi cho người đọc, một câu đùa nhẹ rút từ điều đã có: "giảm nửa giá cho người đi cùng" thì "rủ thêm một người là coi như được mời". Bài bản tin, bài đăng, bài phát biểu mở bằng dữ kiện gợi nhất, đừng kể lần lượt từng dữ kiện.
 - **Gợi ý để ngoài bài.** Bước tiếp theo, đề xuất, lời hẹn mà mình nghĩ người viết nên thêm: không viết vào bài, vì đó là việc của họ. Đặt sau bài, một hai dòng, kèm sẵn câu mẫu: *Nếu anh sẵn lòng nối hai bên, thêm câu: "Tôi sẽ nhắn chị ấy liên hệ với anh trong tuần này."* Người viết thấy đúng thì chép vào.
 
+## Dùng cái tiếng Việt có sẵn
+
+Gọt hết khuôn dịch mà không đưa gì vào thay thì bài sạch nhưng nhạt. Tiếng Việt có những cách nói gọn và gợi hơn mà AI hay quên. Dùng khi hợp vai và hợp chỗ, không phải để câu nào cũng có:
+
+- **Để động từ nối thẳng vào nhau** khi một người làm liền mấy việc: "ra bưu điện lấy hàng mang về", không cần "để… và sau đó…".
+- **Nói điều kiện không cần "nếu"** khi vẫn rõ là điều kiện: "Anh chị cần hỏi gì cứ nhắn em." Quy định, hợp đồng, hướng dẫn kỹ thuật thì giữ "nếu".
+- **Nhắc lại bằng loại từ:** "Phòng có ba máy in, một cái hết mực, hai cái kia vẫn chạy", không lặp "máy in", không dùng "nó", "chúng".
+- **Vật ở đâu thì nói thẳng:** "Thông báo dán ở cửa thang máy", không cần "được dán".
+- **Từ láy khi cần tả cảnh, tả người, tả tiếng động:** "đồ đạc ngổn ngang", "mưa lất phất" gợi hơn "không gọn gàng", "mưa nhẹ". Từ láy thay cho chữ nhạt trong điều người nhờ đã kể, không phải cớ để thêm cử chỉ, tiếng động, cảm giác mới: họ nói "trời lạnh" thì đừng viết thêm "tôi co ro". Một đoạn một hai từ là đủ. "Rộn ràng", "lung linh", "ấm áp" rải khắp bài là văn máy. Báo cáo, công văn, thông báo thường không cần.
+
 ## Vai và xưng hô
 
 - **Chọn một cặp xưng hô theo quan hệ, giữ đến hết bài.** Đừng mặc định "tôi – bạn".
